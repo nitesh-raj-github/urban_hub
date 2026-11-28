@@ -1,0 +1,17 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+*.iml
+android/.gradle/
+android/local.properties
+android/app/google-services.json
+*.log
+# Local build artifacts and project-specific scratch/output files
+android/build/
+.apk/
+.abk/
+output/
+tmp/
